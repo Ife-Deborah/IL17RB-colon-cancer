@@ -1,0 +1,8 @@
+cohort,role,endpoint,n,events
+GSE_Discovery,Primary development,OS,443,149
+GSE_Validation,Predefined GSE validation subset,OS,119,42
+GSE_Pooled,Pooled GSE sensitivity,OS,562,191
+TCGA_COAD,Independent external cohort,OS,455,102
+GSE_Discovery,Primary development,RFS,440,141
+GSE_Validation,Predefined GSE validation subset,RFS,117,36
+GSE_Pooled,Pooled GSE sensitivity,RFS,557,177

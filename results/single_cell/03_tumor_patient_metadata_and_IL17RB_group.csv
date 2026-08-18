@@ -1,0 +1,60 @@
+PID,MMRStatus,site,detailed_site,sex,age,tumor_stage,nodal_status,metastasis_status,SC3Pv2,SC3Pv3,chemistry,fraction_v3,tumor_epithelial_cells,normal_epithelial_cells,IL17RB_counts,tumor_library_size,IL17RB_log2CPM,IL17RB_group
+C103,MMRp,left,LEFT colon (sigmoid colon),M,45,pT2,Nneg,not entered (Mx),4608,0,SC3Pv2,0.0,4608,0,861,73783336.0,3.6632650911595555,High
+C104,MMRp,right,RIGHT colon (transverse),M,81,pT3,Nneg,not entered (Mx),1883,0,SC3Pv2,0.0,1883,0,100,13509790.0,3.07073957825087,High
+C105,MMRp,right,RIGHT colon (ascending colon),M,71,pT4a,Npos,not entered (Mx),1412,0,SC3Pv2,0.0,1412,0,91,16907503.0,2.6740596665980565,Low
+C106,MMRd,right,RIGHT colon (cecum),M,67,pT4a,Nneg,not entered (Mx),1123,0,SC3Pv2,0.0,1123,1062,102,8022100.0,3.7776695846891735,High
+C107,MMRp,right,RIGHT colon (transverse),M,62,pT3,Npos,not entered (Mx),2259,0,SC3Pv2,0.0,2259,1156,1047,88960242.0,3.6746078192936094,High
+C109,MMRd,right,RIGHT colon (ascending colon),F,60,pT3,Nneg,not entered (Mx),1521,0,SC3Pv2,0.0,1521,1555,247,31666159.0,3.1375240243533544,High
+C110,MMRd,right,RIGHT colon (hepatic flexure),M,59,pT3,Npos,not entered (Mx),791,0,SC3Pv2,0.0,791,631,282,14731105.0,4.332218607999176,High
+C111,MMRd,right,RIGHT colon (hepatic flexure to cecum),F,62,pT3,Nneg,not entered (Mx),653,0,SC3Pv2,0.0,653,746,54,13590428.0,2.3142280585798733,Low
+C112,MMRp,right,RIGHT colon (cecum),M,50,pT3,Nneg,not entered (Mx),1776,0,SC3Pv2,0.0,1776,743,182,34000946.0,2.667390839059758,Low
+C113,MMRp,right,RIGHT colon,M,52,pT2,Npos,not entered (Mx),2926,0,SC3Pv2,0.0,2926,371,445,71652950.0,2.8500975003858255,Low
+C114,MMRd,right,RIGHT colon (transverse),M,76,pT3,Npos,not entered (Mx),1523,0,SC3Pv2,0.0,1523,497,514,42664809.0,3.705690387855629,High
+C115,MMRd,right,RIGHT colon (Ascending colon),M,72,pT3,Nneg,not entered (Mx),562,0,SC3Pv2,0.0,562,308,90,10138527.0,3.3040771718901034,High
+C116,MMRd,right,RIGHT colon (Ascending colon),M,72,pT3,Nneg,not entered (Mx),921,0,SC3Pv2,0.0,921,1225,72,16442466.0,2.427312564660382,Low
+C118,MMRd,right,RIGHT colon (Cecum/Ascending Colon),M,77,pT2,Nneg,not entered (Mx),1200,0,SC3Pv2,0.0,1200,0,346,23798149.0,3.957816732042836,High
+C119,MMRd,right,RIGHT colon (Cecum/Ascending Colon),M,48,pT3,Npos,not entered (Mx),1034,0,SC3Pv2,0.0,1034,22,339,18111050.0,4.301430680558513,High
+C122,MMRd,right,RIGHT colon (Cecum/ascending colon),F,82,pT3,Nneg,not entered (Mx),2119,0,SC3Pv2,0.0,2119,2561,475,39708583.0,3.696233055992253,High
+C123,MMRd,right,RIGHT colon (Ascending colon),M,58,pT3,Nneg,not entered (Mx),4119,0,SC3Pv2,0.0,4119,2337,242,62983924.0,2.2756776512046546,Low
+C125,MMRp,left,LEFT colon (Sigmoid colon),M,49,pT3,Npos,not entered (Mx),2114,0,SC3Pv2,0.0,2114,3957,591,49996371.0,3.6804209036575184,High
+C126,MMRp,right,RIGHT colon (cecum),F,81,pT4a,Nneg,not entered (Mx),956,0,SC3Pv2,0.0,956,4054,207,20011734.0,3.5038487847567885,High
+C129,MMRp,left,LEFT colon,F,35,pT3,Nneg,not entered (Mx),3125,0,SC3Pv2,0.0,3125,1006,22,77895468.0,0.3588798341861481,Low
+C130,MMRd,right,RIGHT colon (Cecum;  Ileocecal valve),F,89,pT4a,Npos,not entered (Mx),3229,0,SC3Pv2,0.0,3229,2065,1191,67328160.0,4.2241543639905865,High
+C132,MMRd,left,LEFT colon,M,42,pT4a,Nneg,not entered (Mx),1367,0,SC3Pv2,0.0,1367,975,163,37192599.0,2.42830116820702,Low
+C133,MMRp,right,RIGHT colon,F,73,pT4a,Nneg,not entered (Mx),1005,0,SC3Pv2,0.0,1005,608,175,17167001.0,3.4846506832176445,High
+C134,MMRp,left,LEFT (Sigmoid),M,58,pT4a,Npos,not entered (Mx),1232,0,SC3Pv2,0.0,1232,1601,37,18997219.0,1.5595669420194023,Low
+C135,MMRp,right,RIGHT (CECUM),M,90,pT1,Nneg,not entered (Mx),1069,0,SC3Pv2,0.0,1069,672,37,13800622.0,1.880112870025687,Low
+C137,MMRd,right,RIGHT (ascending),F,56,pT3,Npos,not entered (Mx),732,0,SC3Pv2,0.0,732,829,60,14993782.0,2.3224066500654197,Low
+C138,MMRd,right,RIGHT colon (transverse),M,60,pT3,Nneg,not entered (Mx),468,0,SC3Pv2,0.0,468,624,40,5073012.0,3.1513493830207002,High
+C139,MMRd,right,RIGHT colon,F,61,pT4a,Nneg,not entered (Mx),3125,0,SC3Pv2,0.0,3125,1454,157,41451904.0,2.259279128693314,Low
+C140,MMRp,left,LEFT (sigmoid),M,35,pT1,Npos,not entered (Mx),2397,0,SC3Pv2,0.0,2397,1162,481,52562763.0,3.343544966198336,High
+C142,MMRd,right,RIGHT (hepatic flexure),F,51,pT3,Npos,not entered (Mx),1383,0,SC3Pv2,0.0,1383,1393,37,18319916.0,1.594386077401085,Low
+C143,MMRd,right,RIGHT (cecum),F,55,pT3,Nneg,not entered (Mx),1278,0,SC3Pv2,0.0,1278,2104,16,22599673.0,0.7722867275502133,Low
+C144,MMRd,right,RIGHT (cecum),M,91,pT3,Nneg,not entered (Mx),922,0,SC3Pv2,0.0,922,0,59,10977498.0,2.6723418112569397,Low
+C145,MMRp,right,RIGHT colon,F,59,pT4a,Npos,"pM1c (Metastases the peritoneal surface, alone or with other site or organ metastases): Sites involved: Liver and peritoneum.",2142,0,SC3Pv2,0.0,2142,0,272,43363187.0,2.8624715638436036,Low
+C146,MMRd,right,RIGHT (ascending),F,64,pT3,Nneg,not entered (Mx),1889,0,SC3Pv2,0.0,1889,0,322,28432895.0,3.623505301600054,High
+C147,MMRd,right,RIGHT (cecum),F,73,pT4a,Npos,not entered (Mx),2096,0,SC3Pv2,0.0,2096,0,242,41395497.0,2.7752710897188653,Low
+C149,MMRp,right,RIGHT colon,F,47,pT4a,Npos,not entered (Mx),1302,0,SC3Pv2,0.0,1302,0,99,22931166.0,2.4106853108011737,Low
+C151,MMRd,right,RIGHT (cecum),F,76,pT3,Nneg,not entered (Mx),329,0,SC3Pv2,0.0,329,2616,45,10909487.0,2.357509844529619,Low
+C152,MMRd,right,RIGHT (hepatic flexure),F,77,pT2,Nneg,not entered (Mx),1077,0,SC3Pv2,0.0,1077,1226,44,10722957.0,2.35144338626914,Low
+C153,MMRp,left,LEFT (sigmoid),F,36,pT2,Npos,not entered (Mx),2614,0,SC3Pv2,0.0,2614,0,128,32213004.0,2.314276142075454,Low
+C154,MMRd,right,RIGHT (transverse),F,78,pT2,Npos,not entered (Mx),0,1911,SC3Pv3,1.0,1911,0,834,66014069.0,3.769102122492302,High
+C155,MMRp,right,RIGHT (ascending),F,53,pT3,Npos,M1a,0,1454,SC3Pv3,1.0,1454,1719,409,66544912.0,2.837181332783955,Low
+C156,MMRd,right,RIGHT colon,F,76,pT3,Nneg,not entered (Mx),0,640,SC3Pv3,1.0,640,0,327,27552614.0,3.685738629499192,High
+C157,MMRp,left,LEFT(descending),F,62,pT4a,Npos,not entered (Mx),0,2530,SC3Pv3,1.0,2530,2024,830,103229359.0,3.1763783550509723,High
+C158,MMRd,right,RIGHT colon,F,84,pT3,Nneg,not entered (Mx),0,815,SC3Pv3,1.0,815,0,471,39406350.0,3.6951462462506006,High
+C159,MMRp,right,RIGHT (cecum),M,57,pT3,Npos,not entered (Mx),0,984,SC3Pv3,1.0,984,0,889,71656663.0,3.744848141509488,High
+C160,MMRp,right,RIGHT (ascending),F,52,pt4a,Npos,not entered (Mx),0,2273,SC3Pv3,1.0,2273,0,858,110000221.0,3.1375009546229418,High
+C161,MMRp,right,RIGHT colon,M,71,pT3,Nneg,not entered (Mx),0,2424,SC3Pv3,1.0,2424,0,1383,109286917.0,3.7713323364366493,High
+C162,MMRp,right,RIGHT colon,M,47,pt4a,Npos,not entered (Mx),4145,4261,Mixed,0.506899833452296,8406,973,4280,259382505.0,4.129342980017677,High
+C163,MMRd,right,RIGHT (transverse),F,71,pT4a,Nneg,not entered (Mx),0,2216,SC3Pv3,1.0,2216,0,211,34090954.0,2.8458563596409667,Low
+C164,MMRd,right,RIGHT (ascending),F,60,pT4a,Nneg,not entered (Mx),0,1573,SC3Pv3,1.0,1573,0,311,45069184.0,2.9819443484009156,Low
+C165,MMRd,right,RIGHT colon,M,69,pT4a,Npos,M1c,0,1100,SC3Pv3,1.0,1100,390,458,81643151.0,2.724601944759672,Low
+C166,MMRp,left,LEFT (Sigmoid),M,60,pT3,Npos,not entered (Mx),0,4730,SC3Pv3,1.0,4730,0,533,139803915.0,2.266781338760708,Low
+C167,MMRd,right,RIGHT (cecum),F,72,pT3,Nneg,not entered (Mx),0,286,SC3Pv3,1.0,286,0,16,7378107.0,1.663835498186102,Low
+C168,MMRd,right,RIGHT colon,M,82,pT2,Nneg,not entered (Mx),0,766,SC3Pv3,1.0,766,0,355,49552621.0,3.0292940958060317,High
+C169,MMRd,right,RIGHT (transverse),M,62,pT2,Npos,not entered (Mx),0,637,SC3Pv3,1.0,637,0,687,33062156.0,4.444868734148841,High
+C170,MMRd,right,Right (ascending),F,77,pT3,Nneg,not entered (Mx),0,3724,SC3Pv3,1.0,3724,208,520,131336231.0,2.310137520311188,Low
+C171,MMRp,right,RIGHT colon,M,61,pT2,Nneg,not entered (Mx),0,4865,SC3Pv3,1.0,4865,0,948,175757235.0,2.676674420370583,Low
+C172,MMRp,right,RIGHT (ascending),F,61,pT3,Nneg,not entered (Mx),0,374,SC3Pv3,1.0,374,0,275,21459915.0,3.7881207810881437,High
+C173,MMRd,left,LEFT(descending),F,49,pT4a,Npos,not entered (Mx),0,999,SC3Pv3,1.0,999,0,142,18749788.0,3.0998706463427124,High

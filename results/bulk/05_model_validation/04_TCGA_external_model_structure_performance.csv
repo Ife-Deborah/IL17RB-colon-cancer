@@ -1,0 +1,4 @@
+model,cohort,n,events,cindex,auc_3y,auc_5y
+Clinical,TCGA-COAD external model-structure assessment,444,97,0.733003685041739,0.767865381439823,0.719598988762544
+Clinical + linear IL17RB,TCGA-COAD external model-structure assessment,444,97,0.738174024215989,0.783308261715202,0.694908971942653
+Clinical + spline IL17RB,TCGA-COAD external model-structure assessment,444,97,0.753703842972099,0.795198222573098,0.718559957269661

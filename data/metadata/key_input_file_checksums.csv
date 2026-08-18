@@ -1,0 +1,8 @@
+dataset,file_name,file_path,md5,size_bytes
+GSE39582,GSE39582_series_matrix.csv,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/GSE39582/GSE39582_series_matrix.csv,6952cb2fa3fa183be65e3759000b1695,382601472
+GSE39582,GPL570-tbl-1.txt,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/GSE39582/GPL570-tbl-1.txt,a0465e5fd52e995d8c1e588739c9a847,79444028
+TCGA-COAD,gdc_manifest.2024-10-07.txt,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/TCGA/gdc_manifest.2024-10-07.txt,4f521d2f5d9973d7b41d422ac5ff8b27,3972923
+TCGA-COAD,gdc_sample_sheet.2024-10-07.tsv,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/TCGA/gdc_sample_sheet.2024-10-07.tsv,ea2f4f859ec55c0687c82a57b8480eca,5880141
+TCGA-COAD,clinical.tsv,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/TCGA/clinical.cohort.2024-10-12/clinical.tsv,f4cd539ed40c4320d42c79b521ebcf87,974925
+TCGA-COAD,follow_up.tsv,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/TCGA/clinical.cohort.2024-10-12/follow_up.tsv,bd82f81935e88dc93892892168302ddb,2752
+TCGA-COAD,sample.tsv,/Users/babaloladeborah/Downloads/cancer informatics/Revision/New for submission/Revision/Second/Bulk_Reanalysis_Final/TCGA/biospecimen.cohort.2024-10-12/sample.tsv,d7aa5bd19b2dfd9eeebf6f6625ecb977,459978

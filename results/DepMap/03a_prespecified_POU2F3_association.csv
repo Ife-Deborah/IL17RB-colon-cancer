@@ -1,0 +1,2 @@
+Analysis,Role,Method,N,Spearman_rho,P_value,BH_q_within_9_gene_family
+Continuous IL17RB vs POU2F3,Prespecified representative tuft-lineage marker,Spearman rank correlation,66,-0.004801219092413617,0.9694801960943414,0.9694801960943414

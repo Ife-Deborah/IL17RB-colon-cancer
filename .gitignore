@@ -1,0 +1,64 @@
+# Raw source data
+GSE39582/
+TCGA/
+single_cell_work/
+/Cell_Line/
+
+# Generated bulk data and outputs
+harmonized_data/
+outputs_01/
+outputs_02/
+outputs_03/
+outputs_04/
+outputs_05/
+
+# Generated single-cell data and outputs
+figs_sc/
+results_sc_revision/
+publication_singlecell_figures/
+
+# Generated DepMap outputs
+IL17RB_tuft_26Q1_outputs/
+
+# External data caches
+external_annotations/cbioportal_cache/
+
+# Large analysis objects
+*.rds
+*.RDS
+*.h5
+*.h5ad
+
+# R
+.Rhistory
+.RData
+.Ruserdata
+.Rproj.user/
+.Renviron
+
+# Python
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+venv/
+env/
+
+# Temporary files
+*.tmp
+*.temp
+*.bak
+*.swp
+*~
+~$*
+
+# Operating-system files
+.DS_Store
+.AppleDouble
+.LSOverride
+Thumbs.db
+Desktop.ini
+
+# Editor settings
+.vscode/
+.idea/

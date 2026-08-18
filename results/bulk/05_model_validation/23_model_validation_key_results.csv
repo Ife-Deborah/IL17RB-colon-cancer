@@ -1,0 +1,7 @@
+analysis,model,n,events,cindex,delta_cindex
+Discovery apparent,Clinical,442,149,0.697359448846669,0
+Discovery apparent,Clinical + IL17RB,442,149,0.713113404970726,0.0157539561240565
+GSE Validation transported,Clinical,119,42,0.694375516956162,0
+GSE Validation transported,Clinical + IL17RB,119,42,0.710504549214227,0.0161290322580645
+Binary-stage validation sensitivity,Clinical,119,42,0.64929693961952,0
+Binary-stage validation sensitivity,Clinical + IL17RB,119,42,0.66142817755721,0.0121312379376896

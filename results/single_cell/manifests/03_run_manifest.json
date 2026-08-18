@@ -1,0 +1,42 @@
+{
+  "script": "03_core_singlecell_reanalysis_fixed.py",
+  "postprocessing_resume_script": "03b_finish_singlecell_outputs.py",
+  "random_seed": 20260801,
+  "chunk_cells": 2500,
+  "minimum_cells_group": 20,
+  "minimum_cells_paired_epithelial": 50,
+  "primary_colon_exclusion_regex": "rectosigmoid|rectum|rectal",
+  "matrix_shape_feature_by_cell": [
+    43113,
+    370115
+  ],
+  "n_all_patients": 62,
+  "n_primary_strict_colon_patients": 59,
+  "n_primary_paired_patients": 34,
+  "n_excluded_patients": 3,
+  "excluded_patient_ids": [
+    "C124",
+    "C136",
+    "C150"
+  ],
+  "software": {
+    "python": "3.11.15 | packaged by Anaconda, Inc. | (main, Jun 11 2026, 15:12:53) [MSC v.1942 64 bit (AMD64)]",
+    "platform": "Windows-10-10.0.19045-SP0",
+    "numpy": "2.4.6",
+    "pandas": "3.0.5",
+    "scipy": "1.17.1",
+    "h5py": "3.16.0",
+    "matplotlib": "3.11.1",
+    "statsmodels": "0.14.6"
+  },
+  "notes": [
+    "The deposited matrix was treated as an already curated post-QC count matrix.",
+    "No additional cell exclusion based on QC metrics was applied.",
+    "No new doublet removal was performed; published curated annotations were retained.",
+    "Patient PID, not individual cells or technical libraries, was the biological replicate.",
+    "Rectosigmoid/rectal-labelled cases were excluded conservatively from the colon-only primary analysis.",
+    "Multiple tumor lesions from the same patient were summed for primary patient-level pseudobulk analysis.",
+    "Duplicated feature rows were collapsed by gene symbol after count aggregation.",
+    "The plotting/report stage was resumed from saved intermediate tables after a Matplotlib keyword compatibility error; no statistical analysis was recomputed."
+  ]
+}

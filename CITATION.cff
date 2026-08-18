@@ -1,0 +1,36 @@
+cff-version: 1.2.0
+message: "If this repository is used, please cite the associated manuscript and this software repository."
+title: "IL17RB colon adenocarcinoma analysis and reproducibility code"
+type: software
+license: MIT
+authors:
+  - family-names: "Babalola"
+    given-names: "Deborah Oluwaseun"
+  - family-names: "Sun"
+    given-names: "Xiaoli"
+  - family-names: "Deng"
+    given-names: "Pengchao"
+  - family-names: "Jin"
+    given-names: "Shizhu"
+keywords:
+  - "IL17RB"
+  - "colon adenocarcinoma"
+  - "prognostic biomarker"
+  - "single-cell RNA sequencing"
+  - "TCGA-COAD"
+  - "GSE39582"
+  - "GSE178341"
+  - "DepMap"
+preferred-citation:
+  type: article
+  title: "Integrated Bulk-Single-Cell Transcriptomics Identifies IL17RB as a Clinically Relevant Prognostic Biomarker in Colon Cancer"
+  authors:
+    - family-names: "Babalola"
+      given-names: "Deborah Oluwaseun"
+    - family-names: "Sun"
+      given-names: "Xiaoli"
+    - family-names: "Deng"
+      given-names: "Pengchao"
+    - family-names: "Jin"
+      given-names: "Shizhu"
+  year: 2026

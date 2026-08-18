@@ -1,0 +1,737 @@
+cohort,model,horizon,threshold,net_benefit
+GSE Discovery,Clinical,36,0.05,0.177559093533901
+GSE Discovery,Clinical,36,0.06,0.169570292083261
+GSE Discovery,Clinical,36,0.07,0.159127499081646
+GSE Discovery,Clinical,36,0.08,0.150151208312971
+GSE Discovery,Clinical,36,0.09,0.142823326129641
+GSE Discovery,Clinical,36,0.1,0.129502658754668
+GSE Discovery,Clinical,36,0.11,0.115098679530373
+GSE Discovery,Clinical,36,0.12,0.111892330199408
+GSE Discovery,Clinical,36,0.13,0.103469291957602
+GSE Discovery,Clinical,36,0.14,0.0908140060170784
+GSE Discovery,Clinical,36,0.15,0.0934976032724358
+GSE Discovery,Clinical,36,0.16,0.0966630493854498
+GSE Discovery,Clinical,36,0.17,0.0965699801625427
+GSE Discovery,Clinical,36,0.18,0.0969469607802525
+GSE Discovery,Clinical,36,0.19,0.0997827365171252
+GSE Discovery,Clinical,36,0.2,0.09886964297504
+GSE Discovery,Clinical,36,0.21,0.0933291429244412
+GSE Discovery,Clinical,36,0.22,0.0849237062838659
+GSE Discovery,Clinical,36,0.23,0.0835461358994007
+GSE Discovery,Clinical,36,0.24,0.0661179028567433
+GSE Discovery,Clinical,36,0.25,0.0599269197761584
+GSE Discovery,Clinical,36,0.26,0.0599399645624901
+GSE Discovery,Clinical,36,0.27,0.064025291651798
+GSE Discovery,Clinical,36,0.28,0.0624929835897803
+GSE Discovery,Clinical,36,0.29,0.0614498971584695
+GSE Discovery,Clinical,36,0.3,0.0514090763693196
+GSE Discovery,Clinical,36,0.31,0.0516847241816325
+GSE Discovery,Clinical,36,0.32,0.0507875210188816
+GSE Discovery,Clinical,36,0.33,0.0475371213507453
+GSE Discovery,Clinical,36,0.34,0.0480308841869326
+GSE Discovery,Clinical,36,0.35,0.0447716304429646
+GSE Discovery,Clinical,36,0.36,0.041417450165442
+GSE Discovery,Clinical,36,0.37,0.0380760983857753
+GSE Discovery,Clinical,36,0.38,0.0370702017932718
+GSE Discovery,Clinical,36,0.39,0.0360313249846207
+GSE Discovery,Clinical,36,0.4,0.0386997542731275
+GSE Discovery,Clinical,36,0.41,0.0377484147839462
+GSE Discovery,Clinical,36,0.42,0.0363354502847061
+GSE Discovery,Clinical,36,0.43,0.0354016642464747
+GSE Discovery,Clinical,36,0.44,0.0344345287068778
+GSE Discovery,Clinical,36,0.45,0.0334322246022047
+GSE Discovery,Clinical,36,0.46,0.0323927981232844
+GSE Discovery,Clinical,36,0.47,0.0313141480036501
+GSE Discovery,Clinical,36,0.48,0.030194011340953
+GSE Discovery,Clinical,36,0.49,0.0292913422099732
+GSE Discovery,Clinical,36,0.5,0.0281907729969988
+GSE Discovery,Clinical + IL17RB,36,0.05,0.178297633400502
+GSE Discovery,Clinical + IL17RB,36,0.06,0.169749427284947
+GSE Discovery,Clinical + IL17RB,36,0.07,0.159549975650498
+GSE Discovery,Clinical + IL17RB,36,0.08,0.151768272141622
+GSE Discovery,Clinical + IL17RB,36,0.09,0.143378448402999
+GSE Discovery,Clinical + IL17RB,36,0.1,0.135463904624403
+GSE Discovery,Clinical + IL17RB,36,0.11,0.125006601156285
+GSE Discovery,Clinical + IL17RB,36,0.12,0.119897804354847
+GSE Discovery,Clinical + IL17RB,36,0.13,0.117158801539235
+GSE Discovery,Clinical + IL17RB,36,0.14,0.112013693489297
+GSE Discovery,Clinical + IL17RB,36,0.15,0.114327773360368
+GSE Discovery,Clinical + IL17RB,36,0.16,0.100595239394282
+GSE Discovery,Clinical + IL17RB,36,0.17,0.0985780313314337
+GSE Discovery,Clinical + IL17RB,36,0.18,0.0986819434349096
+GSE Discovery,Clinical + IL17RB,36,0.19,0.101318248233905
+GSE Discovery,Clinical + IL17RB,36,0.2,0.0901460581274352
+GSE Discovery,Clinical + IL17RB,36,0.21,0.093893104965084
+GSE Discovery,Clinical + IL17RB,36,0.22,0.0915553620938844
+GSE Discovery,Clinical + IL17RB,36,0.23,0.0871658692082553
+GSE Discovery,Clinical + IL17RB,36,0.24,0.083895160560671
+GSE Discovery,Clinical + IL17RB,36,0.25,0.0821842653795093
+GSE Discovery,Clinical + IL17RB,36,0.26,0.0705792785655953
+GSE Discovery,Clinical + IL17RB,36,0.27,0.0652630372444604
+GSE Discovery,Clinical + IL17RB,36,0.28,0.0571296106430055
+GSE Discovery,Clinical + IL17RB,36,0.29,0.0577203269588426
+GSE Discovery,Clinical + IL17RB,36,0.3,0.0584882895404513
+GSE Discovery,Clinical + IL17RB,36,0.31,0.0566742807399463
+GSE Discovery,Clinical + IL17RB,36,0.32,0.0538327209140473
+GSE Discovery,Clinical + IL17RB,36,0.33,0.0518424926659392
+GSE Discovery,Clinical + IL17RB,36,0.34,0.0483287617669696
+GSE Discovery,Clinical + IL17RB,36,0.35,0.0448674665122352
+GSE Discovery,Clinical + IL17RB,36,0.36,0.0405117357811413
+GSE Discovery,Clinical + IL17RB,36,0.37,0.0410462979703004
+GSE Discovery,Clinical + IL17RB,36,0.38,0.0416886347943704
+GSE Discovery,Clinical + IL17RB,36,0.39,0.0424440466452325
+GSE Discovery,Clinical + IL17RB,36,0.4,0.0414472196121696
+GSE Discovery,Clinical + IL17RB,36,0.41,0.0404166018322232
+GSE Discovery,Clinical + IL17RB,36,0.42,0.0410052600539853
+GSE Discovery,Clinical + IL17RB,36,0.43,0.0400714740157538
+GSE Discovery,Clinical + IL17RB,36,0.44,0.0391043384761569
+GSE Discovery,Clinical + IL17RB,36,0.45,0.0353335069798449
+GSE Discovery,Clinical + IL17RB,36,0.46,0.0343885738171901
+GSE Discovery,Clinical + IL17RB,36,0.47,0.0310645873514844
+GSE Discovery,Clinical + IL17RB,36,0.48,0.0300286726919994
+GSE Discovery,Clinical + IL17RB,36,0.49,0.0264680778154365
+GSE Discovery,Clinical + IL17RB,36,0.5,0.0254775655237596
+GSE Discovery,Treat all,36,0.05,0.177411385560581
+GSE Discovery,Treat all,36,0.06,0.16867461607483
+GSE Discovery,Treat all,36,0.07,0.159749959073256
+GSE Discovery,Treat all,36,0.08,0.15063128778904
+GSE Discovery,Treat all,36,0.09,0.141312206146928
+GSE Discovery,Treat all,36,0.1,0.131786033801659
+GSE Discovery,Treat all,36,0.11,0.122045790167732
+GSE Discovery,Treat all,36,0.12,0.112084177360306
+GSE Discovery,Treat all,36,0.13,0.101893561959607
+GSE Discovery,Treat all,36,0.14,0.0914659555030769
+GSE Discovery,Treat all,36,0.15,0.0807929936005111
+GSE Discovery,Treat all,36,0.16,0.069865913557408
+GSE Discovery,Treat all,36,0.17,0.0586755303807361
+GSE Discovery,Treat all,36,0.18,0.0472122110290235
+GSE Discovery,Treat all,36,0.19,0.0354658467550463
+GSE Discovery,Treat all,36,0.2,0.0234258233742197
+GSE Discovery,Treat all,36,0.21,0.0110809892748912
+GSE Discovery,Treat all,36,0.22,-0.00158037903211247
+GSE Discovery,Treat all,36,0.23,-0.0145706140483889
+GSE Discovery,Treat all,36,0.24,-0.0279026973545674
+GSE Discovery,Treat all,36,0.25,-0.0415903028822439
+GSE Discovery,Treat all,36,0.26,-0.0556478436944523
+GSE Discovery,Treat all,36,0.27,-0.0700905226111047
+GSE Discovery,Treat all,36,0.28,-0.0849343870532197
+GSE Discovery,Treat all,36,0.29,-0.100196388521873
+GSE Discovery,Treat all,36,0.3,-0.115894447175345
+GSE Discovery,Treat all,36,0.31,-0.132047522021672
+GSE Discovery,Treat all,36,0.32,-0.148675687304655
+GSE Discovery,Treat all,36,0.33,-0.165800215730413
+GSE Discovery,Treat all,36,0.34,-0.183443669259983
+GSE Discovery,Treat all,36,0.35,-0.20162999828277
+GSE Discovery,Treat all,36,0.36,-0.220384650087519
+GSE Discovery,Treat all,36,0.37,-0.239734687663847
+GSE Discovery,Treat all,36,0.38,-0.259708920000702
+GSE Discovery,Treat all,36,0.39,-0.280338045201061
+GSE Discovery,Treat all,36,0.4,-0.301654807908098
+GSE Discovery,Treat all,36,0.41,-0.323694172740798
+GSE Discovery,Treat all,36,0.42,-0.346493515671177
+GSE Discovery,Treat all,36,0.43,-0.370092835546481
+GSE Discovery,Treat all,36,0.44,-0.394534988274475
+GSE Discovery,Treat all,36,0.45,-0.419865946556214
+GSE Discovery,Treat all,36,0.46,-0.446135088478017
+GSE Discovery,Treat all,36,0.47,-0.473395518774229
+GSE Discovery,Treat all,36,0.48,-0.501704427158756
+GSE Discovery,Treat all,36,0.49,-0.531123488813264
+GSE Discovery,Treat all,36,0.5,-0.561719312933953
+GSE Discovery,Treat none,36,0.05,0
+GSE Discovery,Treat none,36,0.06,0
+GSE Discovery,Treat none,36,0.07,0
+GSE Discovery,Treat none,36,0.08,0
+GSE Discovery,Treat none,36,0.09,0
+GSE Discovery,Treat none,36,0.1,0
+GSE Discovery,Treat none,36,0.11,0
+GSE Discovery,Treat none,36,0.12,0
+GSE Discovery,Treat none,36,0.13,0
+GSE Discovery,Treat none,36,0.14,0
+GSE Discovery,Treat none,36,0.15,0
+GSE Discovery,Treat none,36,0.16,0
+GSE Discovery,Treat none,36,0.17,0
+GSE Discovery,Treat none,36,0.18,0
+GSE Discovery,Treat none,36,0.19,0
+GSE Discovery,Treat none,36,0.2,0
+GSE Discovery,Treat none,36,0.21,0
+GSE Discovery,Treat none,36,0.22,0
+GSE Discovery,Treat none,36,0.23,0
+GSE Discovery,Treat none,36,0.24,0
+GSE Discovery,Treat none,36,0.25,0
+GSE Discovery,Treat none,36,0.26,0
+GSE Discovery,Treat none,36,0.27,0
+GSE Discovery,Treat none,36,0.28,0
+GSE Discovery,Treat none,36,0.29,0
+GSE Discovery,Treat none,36,0.3,0
+GSE Discovery,Treat none,36,0.31,0
+GSE Discovery,Treat none,36,0.32,0
+GSE Discovery,Treat none,36,0.33,0
+GSE Discovery,Treat none,36,0.34,0
+GSE Discovery,Treat none,36,0.35,0
+GSE Discovery,Treat none,36,0.36,0
+GSE Discovery,Treat none,36,0.37,0
+GSE Discovery,Treat none,36,0.38,0
+GSE Discovery,Treat none,36,0.39,0
+GSE Discovery,Treat none,36,0.4,0
+GSE Discovery,Treat none,36,0.41,0
+GSE Discovery,Treat none,36,0.42,0
+GSE Discovery,Treat none,36,0.43,0
+GSE Discovery,Treat none,36,0.44,0
+GSE Discovery,Treat none,36,0.45,0
+GSE Discovery,Treat none,36,0.46,0
+GSE Discovery,Treat none,36,0.47,0
+GSE Discovery,Treat none,36,0.48,0
+GSE Discovery,Treat none,36,0.49,0
+GSE Discovery,Treat none,36,0.5,0
+GSE Discovery,Clinical,60,0.05,0.292336223220382
+GSE Discovery,Clinical,60,0.06,0.284839312058822
+GSE Discovery,Clinical,60,0.07,0.277181177001314
+GSE Discovery,Clinical,60,0.08,0.269356560746904
+GSE Discovery,Clinical,60,0.09,0.262125428439458
+GSE Discovery,Clinical,60,0.1,0.254045641125846
+GSE Discovery,Clinical,60,0.11,0.246262574564556
+GSE Discovery,Clinical,60,0.12,0.234045482831856
+GSE Discovery,Clinical,60,0.13,0.227866753984124
+GSE Discovery,Clinical,60,0.14,0.221274348218683
+GSE Discovery,Clinical,60,0.15,0.207360191826587
+GSE Discovery,Clinical,60,0.16,0.195981023187893
+GSE Discovery,Clinical,60,0.17,0.184402739011022
+GSE Discovery,Clinical,60,0.18,0.169316510312591
+GSE Discovery,Clinical,60,0.19,0.162425860080045
+GSE Discovery,Clinical,60,0.2,0.157167124147376
+GSE Discovery,Clinical,60,0.21,0.149574766740716
+GSE Discovery,Clinical,60,0.22,0.137067889614241
+GSE Discovery,Clinical,60,0.23,0.137913170479827
+GSE Discovery,Clinical,60,0.24,0.135500453876842
+GSE Discovery,Clinical,60,0.25,0.143647386237382
+GSE Discovery,Clinical,60,0.26,0.143308176025082
+GSE Discovery,Clinical,60,0.27,0.139233412047621
+GSE Discovery,Clinical,60,0.28,0.139804751329983
+GSE Discovery,Clinical,60,0.29,0.137009916579264
+GSE Discovery,Clinical,60,0.3,0.138134401603878
+GSE Discovery,Clinical,60,0.31,0.140857039540067
+GSE Discovery,Clinical,60,0.32,0.135672509760532
+GSE Discovery,Clinical,60,0.33,0.132775251795599
+GSE Discovery,Clinical,60,0.34,0.127678819682258
+GSE Discovery,Clinical,60,0.35,0.127618237641599
+GSE Discovery,Clinical,60,0.36,0.12603901238349
+GSE Discovery,Clinical,60,0.37,0.104770859207911
+GSE Discovery,Clinical,60,0.38,0.0929747983168855
+GSE Discovery,Clinical,60,0.39,0.0855959682400574
+GSE Discovery,Clinical,60,0.4,0.0919415225957464
+GSE Discovery,Clinical,60,0.41,0.0904836856054292
+GSE Discovery,Clinical,60,0.42,0.092494349464311
+GSE Discovery,Clinical,60,0.43,0.0871222179398129
+GSE Discovery,Clinical,60,0.44,0.0863948132647648
+GSE Discovery,Clinical,60,0.45,0.0750575153732281
+GSE Discovery,Clinical,60,0.46,0.0717430317407321
+GSE Discovery,Clinical,60,0.47,0.0686058891199771
+GSE Discovery,Clinical,60,0.48,0.0679038221984865
+GSE Discovery,Clinical,60,0.49,0.0648478089194363
+GSE Discovery,Clinical,60,0.5,0.0640890260035037
+GSE Discovery,Clinical + IL17RB,60,0.05,0.292336223220382
+GSE Discovery,Clinical + IL17RB,60,0.06,0.284839312058822
+GSE Discovery,Clinical + IL17RB,60,0.07,0.277181177001314
+GSE Discovery,Clinical + IL17RB,60,0.08,0.27036607193071
+GSE Discovery,Clinical + IL17RB,60,0.09,0.262890881974432
+GSE Discovery,Clinical + IL17RB,60,0.1,0.254905595097237
+GSE Discovery,Clinical + IL17RB,60,0.11,0.244695548026234
+GSE Discovery,Clinical + IL17RB,60,0.12,0.234997133012333
+GSE Discovery,Clinical + IL17RB,60,0.13,0.227235307080905
+GSE Discovery,Clinical + IL17RB,60,0.14,0.221272867596831
+GSE Discovery,Clinical + IL17RB,60,0.15,0.211819360360527
+GSE Discovery,Clinical + IL17RB,60,0.16,0.198281026845911
+GSE Discovery,Clinical + IL17RB,60,0.17,0.18785905960686
+GSE Discovery,Clinical + IL17RB,60,0.18,0.181935535931757
+GSE Discovery,Clinical + IL17RB,60,0.19,0.176351986761249
+GSE Discovery,Clinical + IL17RB,60,0.2,0.177327974491552
+GSE Discovery,Clinical + IL17RB,60,0.21,0.169884549136274
+GSE Discovery,Clinical + IL17RB,60,0.22,0.162767276150409
+GSE Discovery,Clinical + IL17RB,60,0.23,0.156165880354371
+GSE Discovery,Clinical + IL17RB,60,0.24,0.160124992925165
+GSE Discovery,Clinical + IL17RB,60,0.25,0.161727320704835
+GSE Discovery,Clinical + IL17RB,60,0.26,0.146988801129059
+GSE Discovery,Clinical + IL17RB,60,0.27,0.141984069191052
+GSE Discovery,Clinical + IL17RB,60,0.28,0.133869125304273
+GSE Discovery,Clinical + IL17RB,60,0.29,0.132499405443573
+GSE Discovery,Clinical + IL17RB,60,0.3,0.131328197273309
+GSE Discovery,Clinical + IL17RB,60,0.31,0.12854495156028
+GSE Discovery,Clinical + IL17RB,60,0.32,0.115826180600273
+GSE Discovery,Clinical + IL17RB,60,0.33,0.123206036758842
+GSE Discovery,Clinical + IL17RB,60,0.34,0.120276617670309
+GSE Discovery,Clinical + IL17RB,60,0.35,0.119214132683334
+GSE Discovery,Clinical + IL17RB,60,0.36,0.11553647550784
+GSE Discovery,Clinical + IL17RB,60,0.37,0.115590606953317
+GSE Discovery,Clinical + IL17RB,60,0.38,0.113029472987773
+GSE Discovery,Clinical + IL17RB,60,0.39,0.105572329039804
+GSE Discovery,Clinical + IL17RB,60,0.4,0.101388505429501
+GSE Discovery,Clinical + IL17RB,60,0.41,0.0947503129106279
+GSE Discovery,Clinical + IL17RB,60,0.42,0.0853936770333505
+GSE Discovery,Clinical + IL17RB,60,0.43,0.0808779018680038
+GSE Discovery,Clinical + IL17RB,60,0.44,0.0823424099471008
+GSE Discovery,Clinical + IL17RB,60,0.45,0.0779337556188019
+GSE Discovery,Clinical + IL17RB,60,0.46,0.0705099196510188
+GSE Discovery,Clinical + IL17RB,60,0.47,0.0685148649386904
+GSE Discovery,Clinical + IL17RB,60,0.48,0.0679180551255876
+GSE Discovery,Clinical + IL17RB,60,0.49,0.0664291425051723
+GSE Discovery,Clinical + IL17RB,60,0.5,0.066346582055469
+GSE Discovery,Treat all,60,0.05,0.292336223220382
+GSE Discovery,Treat all,60,0.06,0.284839312058822
+GSE Discovery,Treat all,60,0.07,0.277181177001314
+GSE Discovery,Treat all,60,0.08,0.269356560746904
+GSE Discovery,Treat all,60,0.09,0.261359974904485
+GSE Discovery,Treat all,60,0.1,0.253185687154456
+GSE Discovery,Treat all,60,0.11,0.244827707544876
+GSE Discovery,Treat all,60,0.12,0.236279773853261
+GSE Discovery,Treat all,60,0.13,0.227535335938849
+GSE Discovery,Treat all,60,0.14,0.218587539003172
+GSE Discovery,Treat all,60,0.15,0.209429205669009
+GSE Discovery,Treat all,60,0.16,0.20005281677927
+GSE Discovery,Treat all,60,0.17,0.190450490807851
+GSE Discovery,Treat all,60,0.18,0.180613961763959
+GSE Discovery,Treat all,60,0.19,0.170534555459723
+GSE Discovery,Treat all,60,0.2,0.160203163997881
+GSE Discovery,Treat all,60,0.21,0.149610218321816
+GSE Discovery,Treat all,60,0.22,0.138745658654056
+GSE Discovery,Treat all,60,0.23,0.12759890263129
+GSE Discovery,Treat all,60,0.24,0.116158810923714
+GSE Discovery,Treat all,60,0.25,0.104413650103936
+GSE Discovery,Treat all,60,0.26,0.0923510525052456
+GSE Discovery,Treat all,60,0.27,0.0799579727805633
+GSE Discovery,Treat all,60,0.28,0.0672206408413065
+GSE Discovery,Treat all,60,0.29,0.0541245108192537
+GSE Discovery,Treat all,60,0.3,0.0406542056537137
+GSE Discovery,Treat all,60,0.31,0.026793456860187
+GSE Discovery,Treat all,60,0.32,0.0125250389844978
+GSE Discovery,Treat all,60,0.33,-0.00216930181285385
+GSE Discovery,Treat all,60,0.34,-0.0173089256646705
+GSE Discovery,Treat all,60,0.35,-0.0329143840965432
+GSE Discovery,Treat all,60,0.36,-0.0490075131044119
+GSE Discovery,Treat all,60,0.37,-0.0656115350966575
+GSE Discovery,Treat all,60,0.38,-0.082751170701556
+GSE Discovery,Treat all,60,0.39,-0.100452761572189
+GSE Discovery,Treat all,60,0.4,-0.118744405471843
+GSE Discovery,Treat all,60,0.41,-0.137656105096909
+GSE Discovery,Treat all,60,0.42,-0.157219932295253
+GSE Discovery,Treat all,60,0.43,-0.177470209570732
+GSE Discovery,Treat all,60,0.44,-0.198443711034621
+GSE Discovery,Treat all,60,0.45,-0.220179885279016
+GSE Discovery,Treat all,60,0.46,-0.242721103013943
+GSE Discovery,Treat all,60,0.47,-0.266112932738867
+GSE Discovery,Treat all,60,0.48,-0.290404448222443
+GSE Discovery,Treat all,60,0.49,-0.315648572156354
+GSE Discovery,Treat all,60,0.5,-0.341902461047623
+GSE Discovery,Treat none,60,0.05,0
+GSE Discovery,Treat none,60,0.06,0
+GSE Discovery,Treat none,60,0.07,0
+GSE Discovery,Treat none,60,0.08,0
+GSE Discovery,Treat none,60,0.09,0
+GSE Discovery,Treat none,60,0.1,0
+GSE Discovery,Treat none,60,0.11,0
+GSE Discovery,Treat none,60,0.12,0
+GSE Discovery,Treat none,60,0.13,0
+GSE Discovery,Treat none,60,0.14,0
+GSE Discovery,Treat none,60,0.15,0
+GSE Discovery,Treat none,60,0.16,0
+GSE Discovery,Treat none,60,0.17,0
+GSE Discovery,Treat none,60,0.18,0
+GSE Discovery,Treat none,60,0.19,0
+GSE Discovery,Treat none,60,0.2,0
+GSE Discovery,Treat none,60,0.21,0
+GSE Discovery,Treat none,60,0.22,0
+GSE Discovery,Treat none,60,0.23,0
+GSE Discovery,Treat none,60,0.24,0
+GSE Discovery,Treat none,60,0.25,0
+GSE Discovery,Treat none,60,0.26,0
+GSE Discovery,Treat none,60,0.27,0
+GSE Discovery,Treat none,60,0.28,0
+GSE Discovery,Treat none,60,0.29,0
+GSE Discovery,Treat none,60,0.3,0
+GSE Discovery,Treat none,60,0.31,0
+GSE Discovery,Treat none,60,0.32,0
+GSE Discovery,Treat none,60,0.33,0
+GSE Discovery,Treat none,60,0.34,0
+GSE Discovery,Treat none,60,0.35,0
+GSE Discovery,Treat none,60,0.36,0
+GSE Discovery,Treat none,60,0.37,0
+GSE Discovery,Treat none,60,0.38,0
+GSE Discovery,Treat none,60,0.39,0
+GSE Discovery,Treat none,60,0.4,0
+GSE Discovery,Treat none,60,0.41,0
+GSE Discovery,Treat none,60,0.42,0
+GSE Discovery,Treat none,60,0.43,0
+GSE Discovery,Treat none,60,0.44,0
+GSE Discovery,Treat none,60,0.45,0
+GSE Discovery,Treat none,60,0.46,0
+GSE Discovery,Treat none,60,0.47,0
+GSE Discovery,Treat none,60,0.48,0
+GSE Discovery,Treat none,60,0.49,0
+GSE Discovery,Treat none,60,0.5,0
+GSE Validation,Clinical,36,0.05,0.193881033447229
+GSE Validation,Clinical,36,0.06,0.185310181080092
+GSE Validation,Clinical,36,0.07,0.178612474673837
+GSE Validation,Clinical,36,0.08,0.170778771135064
+GSE Validation,Clinical,36,0.09,0.166577755747537
+GSE Validation,Clinical,36,0.1,0.161270980869408
+GSE Validation,Clinical,36,0.11,0.153080749554423
+GSE Validation,Clinical,36,0.12,0.141123546663063
+GSE Validation,Clinical,36,0.13,0.133030665276195
+GSE Validation,Clinical,36,0.14,0.133649311256904
+GSE Validation,Clinical,36,0.15,0.119831633739881
+GSE Validation,Clinical,36,0.16,0.11801951638416
+GSE Validation,Clinical,36,0.17,0.113707435787698
+GSE Validation,Clinical,36,0.18,0.110836120977986
+GSE Validation,Clinical,36,0.19,0.0962821711766197
+GSE Validation,Clinical,36,0.2,0.0726704909919459
+GSE Validation,Clinical,36,0.21,0.0633911497104427
+GSE Validation,Clinical,36,0.22,0.0524027386838329
+GSE Validation,Clinical,36,0.23,0.0427215389447883
+GSE Validation,Clinical,36,0.24,0.0459850354212548
+GSE Validation,Clinical,36,0.25,0.0589331445330368
+GSE Validation,Clinical,36,0.26,0.0585089243063191
+GSE Validation,Clinical,36,0.27,0.0487832117130047
+GSE Validation,Clinical,36,0.28,0.0424810767976975
+GSE Validation,Clinical,36,0.29,0.0490331817417891
+GSE Validation,Clinical,36,0.3,0.0399323725831377
+GSE Validation,Clinical,36,0.31,0.0347463807806262
+GSE Validation,Clinical,36,0.32,0.0343579906553952
+GSE Validation,Clinical,36,0.33,0.0384458257077898
+GSE Validation,Clinical,36,0.34,0.0382397734161136
+GSE Validation,Clinical,36,0.35,0.0380273810539243
+GSE Validation,Clinical,36,0.36,0.0378083514304166
+GSE Validation,Clinical,36,0.37,0.0290315572547186
+GSE Validation,Clinical,36,0.38,0.0343828333896879
+GSE Validation,Clinical,36,0.39,0.0343828333896879
+GSE Validation,Clinical,36,0.4,0.0343828333896879
+GSE Validation,Clinical,36,0.41,0.0343828333896879
+GSE Validation,Clinical,36,0.42,0.0258320221588788
+GSE Validation,Clinical,36,0.43,0.0258320221588788
+GSE Validation,Clinical,36,0.44,0.0170266153455584
+GSE Validation,Clinical,36,0.45,0.0170266153455584
+GSE Validation,Clinical,36,0.46,0.0170266153455584
+GSE Validation,Clinical,36,0.47,0.0170266153455584
+GSE Validation,Clinical,36,0.48,0.0170266153455584
+GSE Validation,Clinical,36,0.49,0.0170266153455584
+GSE Validation,Clinical,36,0.5,0.0170266153455584
+GSE Validation,Clinical + IL17RB,36,0.05,0.193881033447229
+GSE Validation,Clinical + IL17RB,36,0.06,0.18647336818706
+GSE Validation,Clinical + IL17RB,36,0.07,0.178612474673837
+GSE Validation,Clinical + IL17RB,36,0.08,0.172363402846007
+GSE Validation,Clinical + IL17RB,36,0.09,0.16747890619854
+GSE Validation,Clinical + IL17RB,36,0.1,0.161270980869408
+GSE Validation,Clinical + IL17RB,36,0.11,0.156459219971854
+GSE Validation,Clinical + IL17RB,36,0.12,0.153401843850294
+GSE Validation,Clinical + IL17RB,36,0.13,0.14702750962852
+GSE Validation,Clinical + IL17RB,36,0.14,0.129344458573349
+GSE Validation,Clinical + IL17RB,36,0.15,0.112847721813927
+GSE Validation,Clinical + IL17RB,36,0.16,0.104185083547562
+GSE Validation,Clinical + IL17RB,36,0.17,0.102000618763798
+GSE Validation,Clinical + IL17RB,36,0.18,0.0975308189391754
+GSE Validation,Clinical + IL17RB,36,0.19,0.0945285789659953
+GSE Validation,Clinical + IL17RB,36,0.2,0.0993979766811028
+GSE Validation,Clinical + IL17RB,36,0.21,0.094254523370681
+GSE Validation,Clinical + IL17RB,36,0.22,0.0836653621437223
+GSE Validation,Clinical + IL17RB,36,0.23,0.0890995724391655
+GSE Validation,Clinical + IL17RB,36,0.24,0.0774882750135546
+GSE Validation,Clinical + IL17RB,36,0.25,0.0700564361751218
+GSE Validation,Clinical + IL17RB,36,0.26,0.0746532957329917
+GSE Validation,Clinical + IL17RB,36,0.27,0.0591601452907896
+GSE Validation,Clinical + IL17RB,36,0.28,0.0525112968162009
+GSE Validation,Clinical + IL17RB,36,0.29,0.05498526897681
+GSE Validation,Clinical + IL17RB,36,0.3,0.061695243696486
+GSE Validation,Clinical + IL17RB,36,0.31,0.065034289087401
+GSE Validation,Clinical + IL17RB,36,0.32,0.0603361695375675
+GSE Validation,Clinical + IL17RB,36,0.33,0.0599361856772549
+GSE Validation,Clinical + IL17RB,36,0.34,0.0555042684726043
+GSE Validation,Clinical + IL17RB,36,0.35,0.055291876110415
+GSE Validation,Clinical + IL17RB,36,0.36,0.0465220352560982
+GSE Validation,Clinical + IL17RB,36,0.37,0.0375823684855277
+GSE Validation,Clinical + IL17RB,36,0.38,0.0343828333896879
+GSE Validation,Clinical + IL17RB,36,0.39,0.0343828333896879
+GSE Validation,Clinical + IL17RB,36,0.4,0.0343828333896879
+GSE Validation,Clinical + IL17RB,36,0.41,0.0343828333896879
+GSE Validation,Clinical + IL17RB,36,0.42,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.43,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.44,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.45,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.46,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.47,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.48,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.49,0.0258320221588788
+GSE Validation,Clinical + IL17RB,36,0.5,0.0170266153455584
+GSE Validation,Treat all,36,0.05,0.193881033447229
+GSE Validation,Treat all,36,0.06,0.185310181080092
+GSE Validation,Treat all,36,0.07,0.17655500930721
+GSE Validation,Treat all,36,0.08,0.167609507713178
+GSE Validation,Treat all,36,0.09,0.158467401688509
+GSE Validation,Treat all,36,0.1,0.14912213775218
+GSE Validation,Treat all,36,0.11,0.139566867884698
+GSE Validation,Treat all,36,0.12,0.129794432792954
+GSE Validation,Treat all,36,0.13,0.119797344020941
+GSE Validation,Treat all,36,0.14,0.109567764812369
+GSE Validation,Treat all,36,0.15,0.0990974896224194
+GSE Validation,Treat all,36,0.16,0.0883779221660422
+GSE Validation,Treat all,36,0.17,0.0774000518793908
+GSE Validation,Treat all,36,0.18,0.0661544286589186
+GSE Validation,Treat all,36,0.19,0.054631135729299
+GSE Validation,Treat all,36,0.2,0.0428197604764389
+GSE Validation,Treat all,36,0.21,0.0307093630652785
+GSE Validation,Treat all,36,0.22,0.0182884426435755
+GSE Validation,Treat all,36,0.23,0.00554490091221799
+GSE Validation,Treat all,36,0.24,-0.00753399718049108
+GSE Validation,Treat all,36,0.25,-0.0209616658890058
+GSE Validation,Treat all,36,0.26,-0.0347522445626155
+GSE Validation,Treat all,36,0.27,-0.0489206473094747
+GSE Validation,Treat all,36,0.28,-0.0634826167993023
+GSE Validation,Treat all,36,0.29,-0.0784547826127869
+GSE Validation,Treat all,36,0.3,-0.0938547245923711
+GSE Validation,Treat all,36,0.31,-0.109701041701798
+GSE Validation,Treat all,36,0.32,-0.126013426961503
+GSE Validation,Treat all,36,0.33,-0.142812749094631
+GSE Validation,Treat all,36,0.34,-0.16012114159543
+GSE Validation,Treat all,36,0.35,-0.177962100019331
+GSE Validation,Treat all,36,0.36,-0.196360588393979
+GSE Validation,Treat all,36,0.37,-0.215343155764647
+GSE Validation,Treat all,36,0.38,-0.234938064018239
+GSE Validation,Treat all,36,0.39,-0.255175428280147
+GSE Validation,Treat all,36,0.4,-0.276087371350784
+GSE Validation,Treat all,36,0.41,-0.297708193847545
+GSE Validation,Treat all,36,0.42,-0.320074561947643
+GSE Validation,Treat all,36,0.43,-0.343225714893358
+GSE Validation,Treat all,36,0.44,-0.367203694729991
+GSE Validation,Treat all,36,0.45,-0.392053601106138
+GSE Validation,Treat all,36,0.46,-0.417823874385106
+GSE Validation,Treat all,36,0.47,-0.444566610806676
+GSE Validation,Treat all,36,0.48,-0.472337914013691
+GSE Validation,Treat all,36,0.49,-0.501198287934707
+GSE Validation,Treat all,36,0.5,-0.531213076812563
+GSE Validation,Treat none,36,0.05,0
+GSE Validation,Treat none,36,0.06,0
+GSE Validation,Treat none,36,0.07,0
+GSE Validation,Treat none,36,0.08,0
+GSE Validation,Treat none,36,0.09,0
+GSE Validation,Treat none,36,0.1,0
+GSE Validation,Treat none,36,0.11,0
+GSE Validation,Treat none,36,0.12,0
+GSE Validation,Treat none,36,0.13,0
+GSE Validation,Treat none,36,0.14,0
+GSE Validation,Treat none,36,0.15,0
+GSE Validation,Treat none,36,0.16,0
+GSE Validation,Treat none,36,0.17,0
+GSE Validation,Treat none,36,0.18,0
+GSE Validation,Treat none,36,0.19,0
+GSE Validation,Treat none,36,0.2,0
+GSE Validation,Treat none,36,0.21,0
+GSE Validation,Treat none,36,0.22,0
+GSE Validation,Treat none,36,0.23,0
+GSE Validation,Treat none,36,0.24,0
+GSE Validation,Treat none,36,0.25,0
+GSE Validation,Treat none,36,0.26,0
+GSE Validation,Treat none,36,0.27,0
+GSE Validation,Treat none,36,0.28,0
+GSE Validation,Treat none,36,0.29,0
+GSE Validation,Treat none,36,0.3,0
+GSE Validation,Treat none,36,0.31,0
+GSE Validation,Treat none,36,0.32,0
+GSE Validation,Treat none,36,0.33,0
+GSE Validation,Treat none,36,0.34,0
+GSE Validation,Treat none,36,0.35,0
+GSE Validation,Treat none,36,0.36,0
+GSE Validation,Treat none,36,0.37,0
+GSE Validation,Treat none,36,0.38,0
+GSE Validation,Treat none,36,0.39,0
+GSE Validation,Treat none,36,0.4,0
+GSE Validation,Treat none,36,0.41,0
+GSE Validation,Treat none,36,0.42,0
+GSE Validation,Treat none,36,0.43,0
+GSE Validation,Treat none,36,0.44,0
+GSE Validation,Treat none,36,0.45,0
+GSE Validation,Treat none,36,0.46,0
+GSE Validation,Treat none,36,0.47,0
+GSE Validation,Treat none,36,0.48,0
+GSE Validation,Treat none,36,0.49,0
+GSE Validation,Treat none,36,0.5,0
+GSE Validation,Clinical,60,0.05,0.284974749241214
+GSE Validation,Clinical,60,0.06,0.277385228128764
+GSE Validation,Clinical,60,0.07,0.26963249150852
+GSE Validation,Clinical,60,0.08,0.261711217135661
+GSE Validation,Clinical,60,0.09,0.253615848820542
+GSE Validation,Clinical,60,0.1,0.245340583431754
+GSE Validation,Clinical,60,0.11,0.236879357022992
+GSE Validation,Clinical,60,0.12,0.231468625398442
+GSE Validation,Clinical,60,0.13,0.222926779318817
+GSE Validation,Clinical,60,0.14,0.216121907707105
+GSE Validation,Clinical,60,0.15,0.197942783966675
+GSE Validation,Clinical,60,0.16,0.184306884022474
+GSE Validation,Clinical,60,0.17,0.175609197033307
+GSE Validation,Clinical,60,0.18,0.166699371337087
+GSE Validation,Clinical,60,0.19,0.151807809641187
+GSE Validation,Clinical,60,0.2,0.14560579665804
+GSE Validation,Clinical,60,0.21,0.13638709037008
+GSE Validation,Clinical,60,0.22,0.133639327365568
+GSE Validation,Clinical,60,0.23,0.13854113528486
+GSE Validation,Clinical,60,0.24,0.136192064124197
+GSE Validation,Clinical,60,0.25,0.127269779425833
+GSE Validation,Clinical,60,0.26,0.127698256894044
+GSE Validation,Clinical,60,0.27,0.128789994004826
+GSE Validation,Clinical,60,0.28,0.126482928762044
+GSE Validation,Clinical,60,0.29,0.126172133721981
+GSE Validation,Clinical,60,0.3,0.121669081595976
+GSE Validation,Clinical,60,0.31,0.113564016666037
+GSE Validation,Clinical,60,0.32,0.105511943662329
+GSE Validation,Clinical,60,0.33,0.086500855355757
+GSE Validation,Clinical,60,0.34,0.0737307331446878
+GSE Validation,Clinical,60,0.35,0.0712324755074013
+GSE Validation,Clinical,60,0.36,0.0572430357785196
+GSE Validation,Clinical,60,0.37,0.0451824327702522
+GSE Validation,Clinical,60,0.38,0.0398439008710401
+GSE Validation,Clinical,60,0.39,0.0522183120259346
+GSE Validation,Clinical,60,0.4,0.0493202424761469
+GSE Validation,Clinical,60,0.41,0.0372719724411169
+GSE Validation,Clinical,60,0.42,0.0353394218496942
+GSE Validation,Clinical,60,0.43,0.0339007951415468
+GSE Validation,Clinical,60,0.44,0.0510954670754255
+GSE Validation,Clinical,60,0.45,0.0417725617054711
+GSE Validation,Clinical,60,0.46,0.0409718714870981
+GSE Validation,Clinical,60,0.47,0.0218452771520671
+GSE Validation,Clinical,60,0.48,0.0209824143260266
+GSE Validation,Clinical,60,0.49,0.0315096791812995
+GSE Validation,Clinical,60,0.5,0.0310433948776588
+GSE Validation,Clinical + IL17RB,60,0.05,0.284974749241214
+GSE Validation,Clinical + IL17RB,60,0.06,0.277385228128764
+GSE Validation,Clinical + IL17RB,60,0.07,0.26963249150852
+GSE Validation,Clinical + IL17RB,60,0.08,0.261711217135661
+GSE Validation,Clinical + IL17RB,60,0.09,0.253615848820542
+GSE Validation,Clinical + IL17RB,60,0.1,0.247982861152384
+GSE Validation,Clinical + IL17RB,60,0.11,0.239818519880773
+GSE Validation,Clinical + IL17RB,60,0.12,0.231468625398442
+GSE Validation,Clinical + IL17RB,60,0.13,0.213587356172449
+GSE Validation,Clinical + IL17RB,60,0.14,0.208718106611896
+GSE Validation,Clinical + IL17RB,60,0.15,0.188603360820307
+GSE Validation,Clinical + IL17RB,60,0.16,0.182042074547648
+GSE Validation,Clinical + IL17RB,60,0.17,0.178044549390274
+GSE Validation,Clinical + IL17RB,60,0.18,0.174529535801883
+GSE Validation,Clinical + IL17RB,60,0.19,0.165936762726661
+GSE Validation,Clinical + IL17RB,60,0.2,0.166046857631687
+GSE Validation,Clinical + IL17RB,60,0.21,0.160741398094535
+GSE Validation,Clinical + IL17RB,60,0.22,0.146702609806332
+GSE Validation,Clinical + IL17RB,60,0.23,0.131890503534973
+GSE Validation,Clinical + IL17RB,60,0.24,0.133905796087163
+GSE Validation,Clinical + IL17RB,60,0.25,0.134531598705207
+GSE Validation,Clinical + IL17RB,60,0.26,0.131281002599208
+GSE Validation,Clinical + IL17RB,60,0.27,0.120361833723114
+GSE Validation,Clinical + IL17RB,60,0.28,0.123583644121788
+GSE Validation,Clinical + IL17RB,60,0.29,0.127481934139198
+GSE Validation,Clinical + IL17RB,60,0.3,0.123695242599089
+GSE Validation,Clinical + IL17RB,60,0.31,0.125837873755998
+GSE Validation,Clinical + IL17RB,60,0.32,0.11354579144781
+GSE Validation,Clinical + IL17RB,60,0.33,0.10269548206639
+GSE Validation,Clinical + IL17RB,60,0.34,0.108404713966114
+GSE Validation,Clinical + IL17RB,60,0.35,0.0875306158171687
+GSE Validation,Clinical + IL17RB,60,0.36,0.0910748248751301
+GSE Validation,Clinical + IL17RB,60,0.37,0.0772011641019207
+GSE Validation,Clinical + IL17RB,60,0.38,0.0731982364133032
+GSE Validation,Clinical + IL17RB,60,0.39,0.0611011066290738
+GSE Validation,Clinical + IL17RB,60,0.4,0.0664289780985423
+GSE Validation,Clinical + IL17RB,60,0.41,0.0467326356838924
+GSE Validation,Clinical + IL17RB,60,0.42,0.0349609580606135
+GSE Validation,Clinical + IL17RB,60,0.43,0.0326077920333341
+GSE Validation,Clinical + IL17RB,60,0.44,0.0397151217668351
+GSE Validation,Clinical + IL17RB,60,0.45,0.0572416587254342
+GSE Validation,Clinical + IL17RB,60,0.46,0.0560406233978748
+GSE Validation,Clinical + IL17RB,60,0.47,0.0456826336445623
+GSE Validation,Clinical + IL17RB,60,0.48,0.0443883394055015
+GSE Validation,Clinical + IL17RB,60,0.49,0.0460638926242744
+GSE Validation,Clinical + IL17RB,60,0.5,0.0570215737598312
+GSE Validation,Treat all,60,0.05,0.284974749241214
+GSE Validation,Treat all,60,0.06,0.277385228128764
+GSE Validation,Treat all,60,0.07,0.26963249150852
+GSE Validation,Treat all,60,0.08,0.261711217135661
+GSE Validation,Treat all,60,0.09,0.253615848820542
+GSE Validation,Treat all,60,0.1,0.245340583431754
+GSE Validation,Treat all,60,0.11,0.236879357022992
+GSE Validation,Treat all,60,0.12,0.228225830014032
+GSE Validation,Treat all,60,0.13,0.219373371349693
+GSE Validation,Treat all,60,0.14,0.210315041553626
+GSE Validation,Treat all,60,0.15,0.201043574585886
+GSE Validation,Treat all,60,0.16,0.191551358404629
+GSE Validation,Treat all,60,0.17,0.181830414122618
+GSE Validation,Treat all,60,0.18,0.171872373638607
+GSE Validation,Treat all,60,0.19,0.161668455611782
+GSE Validation,Treat all,60,0.2,0.151209439634285
+GSE Validation,Treat all,60,0.21,0.140485638442168
+GSE Validation,Treat all,60,0.22,0.129486867988715
+GSE Validation,Treat all,60,0.23,0.118202415185822
+GSE Validation,Treat all,60,0.24,0.106621003098642
+GSE Validation,Treat all,60,0.25,0.0947307533558039
+GSE Validation,Treat all,60,0.26,0.082519145511808
+GSE Validation,Treat all,60,0.27,0.0699729730693464
+GSE Validation,Treat all,60,0.28,0.0570782958368165
+GSE Validation,Treat all,60,0.29,0.0438203882597082
+GSE Validation,Treat all,60,0.3,0.030183683323254
+GSE Validation,Treat all,60,0.31,0.0161517115770475
+GSE Validation,Treat all,60,0.32,0.00170703477948203
+GSE Validation,Treat all,60,0.33,-0.0131688264001004
+GSE Validation,Treat all,60,0.34,-0.0284954712517913
+GSE Validation,Treat all,60,0.35,-0.0442937051758419
+GSE Validation,Treat all,60,0.36,-0.0605856339100192
+GSE Validation,Treat all,60,0.37,-0.0773947667309957
+GSE Validation,Treat all,60,0.38,-0.0947461296429715
+GSE Validation,Treat all,60,0.39,-0.112666389699602
+GSE Validation,Treat all,60,0.4,-0.131183991758121
+GSE Validation,Treat all,60,0.41,-0.150329309140657
+GSE Validation,Treat all,60,0.42,-0.170134809881211
+GSE Validation,Treat all,60,0.43,-0.190635240472311
+GSE Validation,Treat all,60,0.44,-0.211867829298808
+GSE Validation,Treat all,60,0.45,-0.23387251226445
+GSE Validation,Treat all,60,0.46,-0.256692183488079
+GSE Validation,Treat all,60,0.47,-0.280372974380524
+GSE Validation,Treat all,60,0.48,-0.304964564922678
+GSE Validation,Treat all,60,0.49,-0.330520531564525
+GSE Validation,Treat all,60,0.5,-0.357098736872045
+GSE Validation,Treat none,60,0.05,0
+GSE Validation,Treat none,60,0.06,0
+GSE Validation,Treat none,60,0.07,0
+GSE Validation,Treat none,60,0.08,0
+GSE Validation,Treat none,60,0.09,0
+GSE Validation,Treat none,60,0.1,0
+GSE Validation,Treat none,60,0.11,0
+GSE Validation,Treat none,60,0.12,0
+GSE Validation,Treat none,60,0.13,0
+GSE Validation,Treat none,60,0.14,0
+GSE Validation,Treat none,60,0.15,0
+GSE Validation,Treat none,60,0.16,0
+GSE Validation,Treat none,60,0.17,0
+GSE Validation,Treat none,60,0.18,0
+GSE Validation,Treat none,60,0.19,0
+GSE Validation,Treat none,60,0.2,0
+GSE Validation,Treat none,60,0.21,0
+GSE Validation,Treat none,60,0.22,0
+GSE Validation,Treat none,60,0.23,0
+GSE Validation,Treat none,60,0.24,0
+GSE Validation,Treat none,60,0.25,0
+GSE Validation,Treat none,60,0.26,0
+GSE Validation,Treat none,60,0.27,0
+GSE Validation,Treat none,60,0.28,0
+GSE Validation,Treat none,60,0.29,0
+GSE Validation,Treat none,60,0.3,0
+GSE Validation,Treat none,60,0.31,0
+GSE Validation,Treat none,60,0.32,0
+GSE Validation,Treat none,60,0.33,0
+GSE Validation,Treat none,60,0.34,0
+GSE Validation,Treat none,60,0.35,0
+GSE Validation,Treat none,60,0.36,0
+GSE Validation,Treat none,60,0.37,0
+GSE Validation,Treat none,60,0.38,0
+GSE Validation,Treat none,60,0.39,0
+GSE Validation,Treat none,60,0.4,0
+GSE Validation,Treat none,60,0.41,0
+GSE Validation,Treat none,60,0.42,0
+GSE Validation,Treat none,60,0.43,0
+GSE Validation,Treat none,60,0.44,0
+GSE Validation,Treat none,60,0.45,0
+GSE Validation,Treat none,60,0.46,0
+GSE Validation,Treat none,60,0.47,0
+GSE Validation,Treat none,60,0.48,0
+GSE Validation,Treat none,60,0.49,0
+GSE Validation,Treat none,60,0.5,0

@@ -1,0 +1,4 @@
+comparison,n_pairs,median_a,median_b,median_paired_difference_a_minus_b,statistic,p_value,analysis,metric,adjusted_p_BH
+cE10_Tuft vs Other_epithelial,10,6.007289075759719,3.0964814793711524,3.511276894028664,0.0,0.001953125,cE10 tuft versus all other epithelial cells,IL17RB_log2CPM,0.0029296875
+cE10_Tuft vs Other_epithelial,10,14.985994397759104,14.977936110011582,4.433202888313133,17.0,0.322265625,cE10 tuft versus all other epithelial cells,IL17RB_positive_percent,0.322265625
+cE10_Tuft vs Other_epithelial,10,0.9168379022822413,-0.4211772789775526,1.3936837020720958,0.0,0.001953125,Independent tuft-marker module,Tuft_module_score,0.0029296875

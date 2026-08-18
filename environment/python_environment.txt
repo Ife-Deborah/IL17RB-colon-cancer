@@ -1,0 +1,26 @@
+Python environment used for the donor-aware single-cell analysis
+
+Python
+------
+Version: 3.11.15
+Distribution: Anaconda
+Build: main, Jun 11 2026, 15:12:53
+Compiler: MSC v.1942 64 bit (AMD64)
+Platform: Windows-10-10.0.19045-SP0
+
+Package versions recorded in the analysis run manifest
+------------------------------------------------------
+h5py==3.16.0
+matplotlib==3.11.1
+numpy==2.4.6
+pandas==3.0.5
+scipy==1.17.1
+statsmodels==0.14.6
+
+Additional packages used by preprocessing and publication-figure scripts
+------------------------------------------------------------------------
+scanpy
+anndata
+openpyxl
+
+The retained run manifests did not record versions for scanpy, anndata, or openpyxl.

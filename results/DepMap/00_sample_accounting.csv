@@ -1,0 +1,4 @@
+Step,N,Definition
+Models in Model.csv,2154,All models in DepMap Model.csv
+Models with default 26Q1 expression profile,1719,IsDefaultEntryForModel == Yes
+Strict colon adenocarcinoma cell lines,66,OncotreePrimaryDisease == 'Colorectal Adenocarcinoma'; OncotreeSubtype == 'Colon Adenocarcinoma'; ModelType == 'Cell Line'

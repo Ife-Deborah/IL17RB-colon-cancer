@@ -1,0 +1,2 @@
+n,events,linear_hr_per_1sd,linear_ci_low,linear_ci_high,linear_wald_p,linear_vs_null_LRT_p,spline_vs_null_global_p,spline_vs_linear_nonlinearity_p,AIC_null,AIC_linear,AIC_spline
+455,102,0.862746471349611,0.714701187178666,1.04145828659458,0.124282732718492,0.129601507340555,0.00550151122729925,0.00569686621690585,1096.90546193939,1096.60819069685,1090.27251261318

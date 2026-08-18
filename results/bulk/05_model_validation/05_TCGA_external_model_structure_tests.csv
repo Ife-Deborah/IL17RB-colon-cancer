@@ -1,0 +1,4 @@
+cohort,comparison,chisq,df,p
+TCGA-COAD external model-structure assessment,Linear IL17RB vs clinical,3.4369069625219,1,0.0637549439941798
+TCGA-COAD external model-structure assessment,Spline IL17RB vs clinical,14.1817941293667,3,0.00266785845026574
+TCGA-COAD external model-structure assessment,Spline vs linear IL17RB,10.7448871668448,2,0.00464277243599828
