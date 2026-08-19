@@ -1,15 +1,46 @@
-Python environment used for the donor-aware single-cell analysis
+Python environments used for the single-cell workflow
+======================================================
 
-Python
-------
-Version: 3.11.15
+A. Scanpy preprocessing and descriptive UMAP generation
+--------------------------------------------------------
+
+System: laboratory Windows workstation
+Python: 3.11.7
+
+scanpy==1.11.4
+anndata==0.12.2
+h5py==3.13.0
+numpy==1.26.4
+pandas==2.2.2
+scipy==1.13.1
+matplotlib==3.8.0
+openpyxl==3.1.2
+
+Scanpy installation:
+conda-forge/noarch::scanpy-1.11.4-pyhd8ed1ab_0
+
+This environment was used by new_singlecell2.py for:
+- cell and gene filtering
+- library-size normalisation
+- log transformation
+- highly variable gene selection
+- scaling
+- principal-component analysis
+- nearest-neighbour graph construction
+- UMAP calculation
+- generation of figs_sc/adata_processed2.h5ad
+
+The processed AnnData object was used for descriptive UMAP-based
+single-cell visualisation.
+
+
+B. Donor-aware inferential analysis
+-----------------------------------
+
+Python: 3.11.15
 Distribution: Anaconda
-Build: main, Jun 11 2026, 15:12:53
-Compiler: MSC v.1942 64 bit (AMD64)
 Platform: Windows-10-10.0.19045-SP0
 
-Package versions recorded in the analysis run manifest
-------------------------------------------------------
 h5py==3.16.0
 matplotlib==3.11.1
 numpy==2.4.6
@@ -17,10 +48,6 @@ pandas==3.0.5
 scipy==1.17.1
 statsmodels==0.14.6
 
-Additional packages used by preprocessing and publication-figure scripts
-------------------------------------------------------------------------
-scanpy
-anndata
-openpyxl
-
-The retained run manifests did not record versions for scanpy, anndata, or openpyxl.
+The donor-aware inferential analyses operated directly on the complete
+deposited count matrix and treated the patient as the biological replicate.
+These analyses did not depend on Scanpy or on the UMAP representation.

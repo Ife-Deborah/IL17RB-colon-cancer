@@ -1,14 +1,16 @@
-# Core single-cell analysis
-numpy==2.4.6
-pandas==3.0.5
-scipy==1.17.1
-h5py==3.16.0
-matplotlib==3.11.1
-statsmodels==0.14.6
-
-# Preprocessing and AnnData handling
-scanpy
-anndata
-
-# Spreadsheet output
-openpyxl
+# Python environment index for the IL17RB single-cell workflow
+#
+# Different computational stages were performed in separate Python
+# environments and are therefore documented separately.
+#
+# Scanpy preprocessing and descriptive UMAP generation:
+#   requirements_scanpy_preprocessing.txt
+#
+# Donor-aware inferential analysis:
+#   requirements_donor_aware.txt
+#
+# See python_environment.txt and README.md in this directory for the
+# computational provenance and role of each environment.
+#
+# Bulk transcriptomic, prognostic-model and DepMap analyses were performed
+# in R and are documented separately in R_sessionInfo.txt.
